@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1084042625040",
+    "project_id": "facebook-clone-9c088",
+    "storage_bucket": "facebook-clone-9c088.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084042625040:android:073d9de9d27583f3850a95",
+        "android_client_info": {
+          "package_name": "com.example.facebook_clone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1084042625040-r0ob6tidt11l7db2fdc85aup35u1haou.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.facebook_clone",
+            "certificate_hash": "e61aa91c9db6de7d8bda1eafcc2fd4a1a40a466b"
+          }
+        },
+        {
+          "client_id": "1084042625040-bvgqg6v8ra9skf71eqp0chu2qeks1ad8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCtenytAvB6keEcBv2qg629sQ_-M2fgXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1084042625040-bvgqg6v8ra9skf71eqp0chu2qeks1ad8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1084042625040-v6i4d3tilkshp5st52blmobnj2iphf4n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.facebookClone"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
